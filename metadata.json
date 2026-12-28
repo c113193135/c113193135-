@@ -1,0 +1,6 @@
+{
+  "name": "台股研究儀表板",
+  "description": "使用固定種子合成資料建立的繁體中文台灣用語股票分析儀表板，支援多選標的、日期區間、績效圖、均線分析與指標比較表。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
